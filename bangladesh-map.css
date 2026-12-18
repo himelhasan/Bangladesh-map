@@ -1,0 +1,16 @@
+.title-tooltip { 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            cursor: pointer; 
+            transform-box: fill-box;
+            transform-origin: center;
+          };
+          
+.title-tooltip:hover { 
+            fill: #1e3a8a !important; 
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
+            transform: scale(1.05); /* Scale up on hover */
+            z-index: 10;
+          };
+
+g { 
+            transition: opacity 0.5s ease-in-out; }
